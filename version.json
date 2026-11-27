@@ -1,0 +1,8 @@
+{
+  "version": "5.0.1",
+  "quark_url": "https://pan.quark.cn/s/b98aeff3a32d",
+  "quark_code": "",
+  "google_url": "https://drive.google.com/drive/folders/1VyNkMF6EGQ3NEZSAyfOWmOV8fCq8vv8w?usp=drive_link",
+  "notes": "Patchi Lab V5.0.0 正式版\n1. 支持移植版巨蛋随身 Lab，不用uart不用手机，用欢乐园随时使用patchilab软件功能\n2. 新增启动自动检查更新（支持夸克与 Google 双网盘下载更新）",
+  "force": false
+}
