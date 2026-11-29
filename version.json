@@ -1,8 +1,8 @@
 {
-  "version": "5.1.0",
+  "version": "5.1.1",
   "quark_url": "https://pan.quark.cn/s/b98aeff3a32d",
   "quark_code": "",
   "google_url": "https://drive.google.com/drive/folders/1VyNkMF6EGQ3NEZSAyfOWmOV8fCq8vv8w?usp=drive_link",
-  "notes": "Patchi Lab V5.1.0 正式版\n1. 兼容通过paralab刷入的中文繁体rom，现在不再报错无法刷入随身lab",
+  "notes": "Patchi Lab V5.1.1 正式版\n1. 礼物商店代码扩充\n2. 新增「读取主机已内嵌资源」：二次添加资源无需重头来，可对已有资源增删\n3. 道具/角色/应用卡三向防呆：导错文件即时弹窗指引正确入口，拦截错误类型文件\n4. 端口报错日志优化，界面按钮优化",
   "force": false
 }
