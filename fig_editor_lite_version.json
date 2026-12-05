@@ -1,9 +1,9 @@
 {
   "app": "huanleyuan-fig-editor-lite",
-  "version": "2.1.0",
+  "version": "2.1.1",
   "quark_url": "https://pan.quark.cn/s/f6f351090915?pwd=bqAa",
   "quark_code": "bqAa",
   "google_url": "https://drive.google.com/drive/folders/1R4az2Seqq5U8Wh_gZkCsmJWrKwieaNiG?usp=drive_link",
-  "notes": "欢乐园角色编辑器-简易版 v2.1.0\n1. n1. 界面全新升级，更加方便小白快速入手",
+  "notes": "欢乐园角色编辑器-简易版 v2.1.1\n1. n1. 界面全新升级，更加方便小白快速入手\n2. 写入容量不够友好报错，小白更容易看懂",
   "force": false
 }
