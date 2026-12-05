@@ -1,9 +1,9 @@
 {
   "app": "huanleyuan-fig-editor-lite",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "quark_url": "https://pan.quark.cn/s/f6f351090915?pwd=bqAa",
   "quark_code": "bqAa",
   "google_url": "https://drive.google.com/drive/folders/1R4az2Seqq5U8Wh_gZkCsmJWrKwieaNiG?usp=drive_link",
-  "notes": "欢乐园角色编辑器-简易版 v2.0.0\n1. 同步 1.7.7 高速中文刷机协议（921600 波特率、64KB 批量读取、单包扇区快写）\n2. 同步机端实时电量显示、底部动态提示条、长按 C 键 3 秒看门狗安全复位与防变砖写保护\n3. 同步 1.7.7 机端外观编辑器（PLK1）与 PCAT/PEXT 联动刷新\n4. 新增在线检查更新提醒（Gitee 优先国内直连，GitHub 自动兜底，支持夸克网盘与 Google 网盘下载）",
+  "notes": "欢乐园角色编辑器-简易版 v2.1.0\n1. n1. 界面全新升级，更加方便小白快速入手",
   "force": false
 }
