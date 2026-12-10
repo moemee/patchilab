@@ -1,8 +1,8 @@
 {
-  "version": "5.1.2",
+  "version": "5.1.3",
   "quark_url": "https://pan.quark.cn/s/b98aeff3a32d",
   "quark_code": "",
   "google_url": "https://drive.google.com/drive/folders/1VyNkMF6EGQ3NEZSAyfOWmOV8fCq8vv8w?usp=drive_link",
-  "notes": "Patchi Lab V5.1.2 正式版\n1. 更新paralab一键升级flash tool功能，解决flash toolv2.2.4等版本无法正常通过paralab网页更新的问题",
+  "notes": "Patchi Lab V5.1.3 正式版\n1. 「下载」和「玩耍」页新增文件夹批量预览：可直接添加多个文件夹、下次打开自动记住，没有配图也能直接显示道具和人物模样\n2. 新增「道具槽位管理」：一眼看出哪些道具槽位冲突（已标注官方店头机/巨蛋机DIY道具占位），支持一键改槽位不互顶\n3. 玩耍页去除多余的镜像模式，直接选人物开玩更顺手\n4. 修改「拓麻星·宇宙机」养成图鉴之前的错误图示\n5. 特制食物功能增加搜索框，可以快速选择自己想要的角色传输",
   "force": false
 }
