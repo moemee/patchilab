@@ -1,9 +1,9 @@
 {
   "app": "huanleyuan-fig-editor-lite",
-  "version": "2.1.3",
+  "version": "2.1.4",
   "quark_url": "https://pan.quark.cn/s/f6f351090915?pwd=bqAa",
   "quark_code": "bqAa",
   "google_url": "https://drive.google.com/drive/folders/1R4az2Seqq5U8Wh_gZkCsmJWrKwieaNiG?usp=drive_link",
-  "notes": "欢乐园角色编辑器-简易版 v2.1.3\n1. 新增宇宙机养成艾丝乐、诺比两只小兔的使用提醒和修改过的rom导出按钮，注意：宇宙机养两只小兔，需要导出修改过角色皮肤的rom后，通过patchilab软件的特制食物功能加载这份rom，然后分别选择对应修改的角色传输特制食物给宇宙机后养成，幼童、青年期各喂一次特制食物即可（都需要在新拓麻星养成）",
+  "notes": "欢乐园角色编辑器-简易版 v2.1.4\n1. 第 3 步宇宙机专属卡片升级为单按钮「去 PatchiLab 发特制食物」一键联动（无副按钮、不在桌面留多余 .bin 文件）\n2. 点击后自动断开串口避免冲突，后台交接已修改的宇宙机 ROM 并自动唤醒/启动 PatchiLab V5.1.4 联动版，直达「特制食物」页并自动置顶选中刚改好的成年角色\n3. 首次未发现 PatchiLab 时仅需指认一次程序位置，此后自动记住；误选 ParaFoodTool 或编辑器自身时会自动纠正/明确提醒，旧版 PatchiLab 友好提示升级",
   "force": false
 }
