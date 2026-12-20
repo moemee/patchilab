@@ -1,8 +1,8 @@
 {
-  "version": "5.1.4",
+  "version": "5.1.5",
   "quark_url": "https://pan.quark.cn/s/b98aeff3a32d",
   "quark_code": "",
   "google_url": "https://drive.google.com/drive/folders/1VyNkMF6EGQ3NEZSAyfOWmOV8fCq8vv8w?usp=drive_link",
-  "notes": "Patchi Lab V5.1.4 正式版\n1. 新增「巨蛋DIY道具」功能，支持 10 色喷雾、5 种动作粉末切换实时预览与商店 0G 免费购买\n2. 新增和欢乐园角色编辑器软件联动，针对宇宙机修改完皮肤后，可以从欢乐园角色编辑器一键启动patchilab，直接打开自制人物对应的特制食物页传输\n3. 修复模拟宇宙机角色联机老款机型时，可能出现的显示错乱、卡死问题，配对动画bug",
+  "notes": "Patchi Lab V5.1.5 正式版\n1. 修复玩耍联机刷不出隐藏角色的问题：现在任意机型之间互相玩耍，都能正常解锁隐藏角色了\n2. 联机发送的角色会自动适配对方机型，老机型玩耍不再担心显示异常",
   "force": false
 }
