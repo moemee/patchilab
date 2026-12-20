@@ -4,6 +4,6 @@
   "quark_url": "https://pan.quark.cn/s/f6f351090915?pwd=bqAa",
   "quark_code": "bqAa",
   "google_url": "https://drive.google.com/drive/folders/1R4az2Seqq5U8Wh_gZkCsmJWrKwieaNiG?usp=drive_link",
-  "notes": "欢乐园角色编辑器-简易版 v2.1.4\n1. 第 3 步宇宙机专属卡片升级为单按钮「去 PatchiLab 发特制食物」一键联动（无副按钮、不在桌面留多余 .bin 文件）\n2. 点击后自动断开串口避免冲突，后台交接已修改的宇宙机 ROM 并自动唤醒/启动 PatchiLab V5.1.4 联动版，直达「特制食物」页并自动置顶选中刚改好的成年角色\n3. 首次未发现 PatchiLab 时仅需指认一次程序位置，此后自动记住；误选 ParaFoodTool 或编辑器自身时会自动纠正/明确提醒，旧版 PatchiLab 友好提示升级",
+  "notes": "欢乐园角色编辑器-简易版 v2.1.4\n1. 第 3 步宇宙机专属卡片升级为单按钮「去 PatchiLab 发特制食物」一键联动（无副按钮、不在桌面留多余 .bin 文件）\n2. 点击后自动断开串口避免冲突，后台交接已修改的宇宙机 ROM 并自动唤醒/启动 PatchiLab V5.1.4 联动版，直达「特制食物」页并自动置顶选中刚改好的成年角色\n3. 首次未发现 PatchiLab 时仅需指认一次程序位置，此后自动记住；误选 ParaFoodTool 或编辑器自身时会自动纠正/明确提醒，旧版 PatchiLab 友好提示升级\n4. 修复多角色修改后最后编辑角色定位不准、首次启动 PatchiLab 等待偏短及非成年角色提示不准确问题，联动稳定性提升\n5. 沿用单角色原厂恢复与全机型高速读写保护机制",
   "force": false
 }
