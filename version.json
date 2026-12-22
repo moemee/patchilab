@@ -1,8 +1,8 @@
 {
-  "version": "5.1.5",
+  "version": "5.1.6",
   "quark_url": "https://pan.quark.cn/s/b98aeff3a32d",
   "quark_code": "",
   "google_url": "https://drive.google.com/drive/folders/1VyNkMF6EGQ3NEZSAyfOWmOV8fCq8vv8w?usp=drive_link",
-  "notes": "Patchi Lab V5.1.5 正式版\n1. 修复玩耍联机刷不出隐藏角色的问题：现在任意机型之间互相玩耍，都能正常解锁隐藏角色了\n2. 联机发送的角色会自动适配对方机型，老机型玩耍不再担心显示异常",
+  "notes": "Patchi Lab V5.1.6 正式版\n1. 随身 Lab 新增原厂风格按键音效：主菜单与全部内置小工具支持方向、确认、返回清脆提示音，重新串口直刷随身 Lab 即可体验\n2. 优化串口通信与刷机稳定性，减少连接异常与写入失败",
   "force": false
 }
