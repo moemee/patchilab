@@ -1,0 +1,9 @@
+{
+  "app": "patchilab-mylab",
+  "version": "1.0.0",
+  "quark_url": "https://pan.quark.cn/s/3282e98c4fc6?pwd=Qhh3",
+  "quark_code": "Qhh3",
+  "google_url": "https://drive.google.com/drive/folders/1PBtu1xiqdH_nUML7vtx7SN4siL8hNNfe?usp=drive_link",
+  "notes": "PatchiLab MyLab v1.0.0 正式版\n1. 支持原版 My Lab 主机串口一键直刷随身系统与固件模块选装\n2. 支持主机 TF 卡随身仓库同步、读卡器高速导出与 TF 卡文件管理\n3. 内置随身 Lab 全部小工具、原厂风格按键音效与实时 160×128 屏幕预览",
+  "force": false
+}
