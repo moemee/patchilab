@@ -1,8 +1,8 @@
 {
-  "version": "5.1.7",
+  "version": "5.1.8",
   "quark_url": "https://pan.quark.cn/s/b98aeff3a32d",
   "quark_code": "",
   "google_url": "https://drive.google.com/drive/folders/1VyNkMF6EGQ3NEZSAyfOWmOV8fCq8vv8w?usp=drive_link",
-  "notes": "Patchi Lab V5.1.7 正式版\n1. 修复随身 Lab 进入「玩耍/生蛋」等联机页面时蜂鸣器持续长鸣的问题，重新直刷随身 Lab 即可恢复清脆按键音\n2. 修复跨机型玩耍/生蛋刷不出隐藏角色的问题，现在选好不同版本机型即可正常触发隐藏进化\n3. 提升玩耍/生蛋动画期间的联机稳定性，大幅减少动画播到一半提示「通讯失败」或超时断开的情况\n4. 优化随身 Lab 联机过程与失败提示文案，改为更直观易懂的中文提示",
+  "notes": "Patchi Lab V5.1.8 正式版\n1. 修复部分电脑串口列表不显示设备名称、无法自动选中 CH340 端口的问题，现在插上即可直接识别并优先选中\n2. 修复随身 Lab 下载页部分大图道具只显示「BIN包」看不到图标的问题，现在可正常预览道具图案",
   "force": false
 }
