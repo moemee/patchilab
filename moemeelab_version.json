@@ -1,7 +1,7 @@
 {
   "app": "moemeelab",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "google_url": "https://drive.google.com/drive/folders/1lrRdCKswHbEVL3XesSPdpPhhYG4XxpMf?usp=drive_link",
-  "notes": "MoemeeLab v1.0.0\n1. Brand-new standalone English character editor for Tamagotchi Paradise\n2. Built-in Special Food preview & direct UART transfer for Neon Planets (no external app needed)\n3. Supports custom PNG sheets, preset JSON import, drink color preview, single-character factory restore, and safe asset-only flashing",
+  "notes": "MoemeeLab v1.0.1\n1. Strengthened application security and runtime protection\n2. Includes character customization, drink color preview, single-character factory restore, and built-in Neon Planets Special Food transfer",
   "force": false
 }
