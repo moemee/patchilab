@@ -1,8 +1,8 @@
 {
-  "version": "5.1.8",
+  "version": "5.1.9",
   "quark_url": "https://pan.quark.cn/s/b98aeff3a32d",
   "quark_code": "",
   "google_url": "https://drive.google.com/drive/folders/1VyNkMF6EGQ3NEZSAyfOWmOV8fCq8vv8w?usp=drive_link",
-  "notes": "Patchi Lab V5.1.8 正式版\n1. 修复部分电脑串口列表不显示设备名称、无法自动选中 CH340 端口的问题，现在插上即可直接识别并优先选中\n2. 修复随身 Lab 下载页部分大图道具只显示「BIN包」看不到图标的问题，现在可正常预览道具图案",
+  "notes": "Patchi Lab V5.1.9 正式版\n1. 随身lab菜单与小工具的按键音效、提示音现已自动跟随游戏本体的音量设置（静音/低/中/高同步生效，游戏静音时随身菜单也保持静音）",
   "force": false
 }
