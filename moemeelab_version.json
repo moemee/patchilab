@@ -1,7 +1,7 @@
 {
   "app": "moemeelab",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "google_url": "https://drive.google.com/drive/folders/1lrRdCKswHbEVL3XesSPdpPhhYG4XxpMf?usp=drive_link",
-  "notes": "MoemeeLab v1.0.1\n1. Strengthened application security and runtime protection\n2. Includes character customization, drink color preview, single-character factory restore, and built-in Neon Planets Special Food transfer",
+  "notes": "MoemeeLab v1.0.2\n1. Improved serial connection stability for USB-UART adapters (CH340/PL2303) with automatic 921600 to 460800 fallback\n2. Automatically recovers devices previously left at 921600 baud without requiring a manual restart",
   "force": false
 }
